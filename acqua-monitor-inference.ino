@@ -10,7 +10,7 @@
 
 #define BLYNK_TEMPLATE_ID "TMPL2k3hyAy_u"
 #define BLYNK_TEMPLATE_NAME "Monitor de Qualidade da Água"
-#define BLYNK_AUTH_TOKEN "4Osxw07uclj3eBu7Beao-u7kFOwtC7z6"
+#define BLYNK_AUTH_TOKEN ""
 
 #define BLYNK_PRINT Serial
 
@@ -24,8 +24,8 @@
 
 // ==================== WIFI ====================
 
-char ssid[] = "iPhone de Enzo (2)";
-char pass[] = "mac&cheese";
+char ssid[] = "";
+char pass[] = "";
 
 // ==================== CONFIGURACOES ====================
 
